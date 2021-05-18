@@ -1,7 +1,18 @@
+**Note:you must measure temp before measure pressure.**
+
 `BMP180(int addr)`  
 Create a BMP180 instance.  
 Param:address of sensor  
 Return value:none  
+  
+`bool begin(BMP180modes_t mode)`  
+init the sensor using given mode.  
+Param:  
+`BMP180_MODE_ULTRALOWPOWER`  
+`BMP180_MODE_STANDARD`  
+`BMP180_MODE_HIRES`  
+`BMP180_MODE_ULTRAHIRES`  
+Return:true if success,false if failed.  
   
 `uint32_t requestMeasurementT()`   
 Send sensor a start temperature measurement command.  
@@ -36,12 +47,3 @@ Return:temperature.
 Get calculated pressure in Pa.  
 Param:none  
 Return:pressure  
-
-`bool begin(BMP180modes_t mode)`  
-init the sensor using given mode.  
-Param:  
-`BMP180_MODE_ULTRALOWPOWER`  
-`BMP180_MODE_STANDARD`  
-`BMP180_MODE_HIRES`  
-`BMP180_MODE_ULTRAHIRES`  
-Return:true if success,false if failed.  
