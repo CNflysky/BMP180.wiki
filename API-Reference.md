@@ -5,14 +5,24 @@ Create a BMP180 instance.
 Param:address of sensor  
 Return value:none  
   
-`bool begin(BMP180modes_t mode)`  
+`bool begin(BMP180modes_t mode,uint8_t sda,uint8_t scl)`  
 init the sensor using given mode.  
+*sda & scl is optional parameter,if not given,use default(sda=4,scl=5)*  
 Param:  
 `BMP180_MODE_ULTRALOWPOWER`  
 `BMP180_MODE_STANDARD`  
 `BMP180_MODE_HIRES`  
 `BMP180_MODE_ULTRAHIRES`  
 Return:true if success,false if failed.  
+  
+`void changeMode(BMP180modes_t mode)`  
+change BMP180 mode.  
+Param:  
+`BMP180_MODE_ULTRALOWPOWER`  
+`BMP180_MODE_STANDARD`  
+`BMP180_MODE_HIRES`  
+`BMP180_MODE_ULTRAHIRES`  
+Return:none
   
 `uint32_t requestMeasurementT()`   
 Send sensor a start temperature measurement command.  
