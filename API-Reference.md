@@ -47,3 +47,14 @@ Return:temperature.
 Get calculated pressure in Pa.  
 Param:none  
 Return:pressure  
+  
+`double getTempInCDirect()`  
+Get temperature directly(without calling measurement and getResult function) in 'C.  
+Param:none  
+Return:Temp(-273.15 if measurement failed)  
+  
+`int32_t getPressureDirect()`  
+Get pressure directly(without calling measurement and getResult function) in Pa.  
+*you needn't call temp measurement too.*  
+Param:none  
+Return:Pressure(INT_MAX if measurement failed)   
