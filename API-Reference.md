@@ -1,7 +1,7 @@
 **Note:you must measure temp before measure pressure.**
 
 `BMP180(int addr)`  
-Create a BMP180 instance.  
+Create a BMP180 object.  
 Param:address of sensor  
 Return value:none  
   
@@ -65,6 +65,6 @@ Return:Temp(-273.15 if measurement failed)
   
 `int32_t getPressureDirect()`  
 Get pressure directly(without calling measurement and getResult function) in Pa.  
-*you needn't call temp measurement too.*  
+*using this function needn't call temp measurement first.*  
 Param:none  
 Return:Pressure(INT_MAX if measurement failed)   
